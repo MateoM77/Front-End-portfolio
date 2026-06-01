@@ -1,0 +1,34 @@
+{
+  "kind": "singleType",
+  "collectionName": "products_pages",
+  "info": {
+    "singularName": "products-page",
+    "pluralName": "products-pages",
+    "displayName": "Products Page"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "default": "Products",
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "Products fetched from FakeStore API.",
+      "pluginOptions": {
+        "i18n": { "localized": true }
+      }
+    }
+  }
+}

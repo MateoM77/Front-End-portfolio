@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+build/
+.cache/
+.strapi/
+.tmp/
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Strapi
+backend/.strapi/
+backend/dist/
+backend/build/
+backend/.cache/
+backend/.tmp/
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+backend/database/*.db
+backend/database/*.sqlite
+
+# Frontend
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+
+# Tests
+coverage/
